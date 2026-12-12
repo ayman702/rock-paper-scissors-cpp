@@ -41,7 +41,16 @@ The project focuses on applying programming fundamentals, logical thinking, prob
 - Apply fundamental C++ programming concepts.
 - Develop a complete console-based application.
 
+## Screenshots
 
+### Game Start
+![Game Start](screenshots/لقطة%20شاشة%202026-12-13%20024029.png)
+
+### Gameplay
+![Gameplay](screenshots/لقطة%20شاشة%202026-12-13%20024047.png)
+
+### Final Results
+![Final Results](screenshots/لقطة%20شاشة%202026-12-13%20024114.png)
 
 ## Author
 Ayman Alzahrani
