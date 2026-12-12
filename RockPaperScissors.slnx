@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RockPaperScissors/RockPaperScissors.vcxproj" Id="8e4211e7-698c-4eaa-ae61-e5fa1f17e769" />
+</Solution>
