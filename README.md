@@ -42,14 +42,7 @@ The project focuses on applying programming fundamentals, logical thinking, prob
 - Develop a complete console-based application.
 ## Screenshots
 
-### Game Start
-![Game Start](screenshots/game-start.png)
 
-### Gameplay
-![Gameplay](screenshots/gameplay.png)
-
-### Final Results
-![Final Results](screenshots/game-results.png)
 ## Author
 Ayman Alzahrani
 Software Engineering Student
