@@ -40,7 +40,7 @@ The project focuses on applying programming fundamentals, logical thinking, prob
 - Practice organizing code into reusable functions.
 - Apply fundamental C++ programming concepts.
 - Develop a complete console-based application.
-## Screenshots
+
 
 
 ## Author
